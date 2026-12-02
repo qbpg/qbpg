@@ -15,6 +15,13 @@ I create websites, web applications, and all kinds of projects — from useful t
 
 </div>
 
+<h2 align="center" id="featured-project">Featured project</h2>
+
+<p align="center">
+  <strong><a href="https://github.com/qbpg/qbpg-monitor">qbpg-monitor</a></strong><br>
+  Linux terminal dashboard with live system metrics, customizable themes, and local journal analysis.
+</p>
+
 <h2 align="center" id="technologies">Technologies</h2>
 
 <div align="center">
